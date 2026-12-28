@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="40" viewBox="0 0 696 40" role="img" aria-label="AI Companion · Local First · Honest by Design">
+  <title>AI Companion · Local First · Honest by Design</title>
+  <g font-family="'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1.6">
+    <rect x="0" y="3" width="196" height="34" rx="17" fill="#d7fa78"/>
+    <text x="98" y="25" text-anchor="middle" fill="#0d2a23">AI COMPANION</text>
+
+    <rect x="210" y="3" width="170" height="34" rx="17" fill="#143c32" stroke="#d7fa78" stroke-opacity="0.38"/>
+    <text x="295" y="25" text-anchor="middle" fill="#eef0e2">LOCAL FIRST</text>
+
+    <rect x="394" y="3" width="302" height="34" rx="17" fill="#143c32" stroke="#d7fa78" stroke-opacity="0.38"/>
+    <text x="545" y="25" text-anchor="middle" fill="#eef0e2">HONEST BY DESIGN</text>
+  </g>
+</svg>
